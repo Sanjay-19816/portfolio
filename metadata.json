@@ -1,0 +1,6 @@
+{
+  "name": "Sanjay Ganesh - Resume Dashboard",
+  "description": "An interactive, professional resume dashboard and portfolio for Sanjay Ganesh D, featuring skill analytics, academic timelines, and an AI Recruiter Chatbot powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
